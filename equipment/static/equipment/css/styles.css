@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+.table:not(.no-accent) thead th {
+    vertical-align: middle;
+}
+
+.table th {
+    background-color: inherit;
+    color: inherit;
+}
+
+.form-group {
+    margin: 15px 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-label { font-weight: 500; }
+
+#equipment-form .form-control, #equipment-form .form-select {
+    background-color: #fff;
+}
+
+#equipment-form .form-control:focus, #equipment-form .form-select:focus {
+    box-shadow: 0 0 0 .15rem rgba(13,110,253,.15);
+}
+
+.detail-view {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+    display:inline-block;
+    font-size:14px;
+    margin-left:10px;
+    padding:2px 8px;
+}
+
+#detail-table th {
+    width: 25%;
+    background-color: var(--bs-light);
+    font-weight: 600;
+}
+
+
+.col-actions {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem;
+}
+
+.action-buttons form {
+    display: inline;
+    margin: 0;
+}
+
+.action-buttons .btn {
+    flex: 0 0 auto;
+    line-height: 1.2;
+}
+
+.fade-highlight { animation: fadeFlash 1.6s ease-in-out; }
+.card-header .status { margin-left: 1rem; }
